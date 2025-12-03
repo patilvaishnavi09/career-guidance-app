@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="bg-gradient">
+        <div class="navbar">
+            <div class="logo">CareerMentor AI</div>
+        </div>
+
+        <div class="result-container">
+            <div class="result-card">
+                <h1>Career Suggestion</h1>
+                <p>Hello <b>{{ name }}</b>,</p>
+                <p>Based on your interests and academic score,</p>
+                <p>we suggest the following career path for you:</p>
+                <h2 class="career-title">{{ career }}</h2>
+
+                <p class="tip">
+                    Tip: You can start learning more about this career through online courses,
+                    projects, and internships to build a strong profile.
+                </p>
+
+                <a href="/" class="back-link">← Check again with different inputs</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

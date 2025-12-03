@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Career Guidance</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="bg-gradient">
+        <div class="navbar">
+            <div class="logo">CareerMentor AI</div>
+        </div>
+
+        <div class="main-container">
+            <div class="info-card">
+                <h2>Find Your Best Career Path</h2>
+                <p>
+                    Answer a few simple questions about your interests and academics.
+                    Our AI will suggest a suitable IT career for you like
+                    <b>Software Developer, Data Analyst, Cloud Engineer, UI/UX Designer</b> and more.
+                </p>
+                <p class="note">* This is a demo guidance system for learning & project purpose.</p>
+            </div>
+
+            <div class="form-card">
+                <h2>Student Details</h2>
+                <form action="/predict" method="POST">
+                    <label>Name</label>
+                    <input type="text" name="name" placeholder="Enter your name" required>
+
+                    <label>Age</label>
+                    <input type="number" name="age" placeholder="e.g. 22" required>
+
+                    <label>Academic Score (%)</label>
+                    <input type="number" name="academic_score" placeholder="e.g. 75" min="0" max="100" required>
+
+                    <label>Interest in Coding (1-5)</label>
+                    <input type="number" name="code_interest" min="1" max="5" required>
+
+                    <label>Interest in Design/UI (1-5)</label>
+                    <input type="number" name="design_interest" min="1" max="5" required>
+
+                    <label>Interest in Data/Math (1-5)</label>
+                    <input type="number" name="data_interest" min="1" max="5" required>
+
+                    <label>Communication Skills (1-5)</label>
+                    <input type="number" name="communication" min="1" max="5" required>
+
+                    <label>Problem Solving Skills (1-5)</label>
+                    <input type="number" name="problem_solving" min="1" max="5" required>
+
+                    <button type="submit">Get Career Suggestion</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
